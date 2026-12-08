@@ -7,6 +7,51 @@
   <meta name="description" content="تواصل مع فروع شركة كيان انترناشونال لتجارة الجملة والتجزئة عبر واتساب، واعثر على أقرب فرع إليك.">
   <title>فروع كيان انترناشونال</title>
   <style>
+    
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.social-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-icon svg {
+  width: 23px;
+  height: 23px;
+}
+
+.social-icon.instagram {
+  background: radial-gradient(
+    circle at 30% 107%,
+    #fdf497 0%,
+    #fdf497 5%,
+    #fd5949 45%,
+    #d6249f 60%,
+    #285AEB 90%
+  );
+}
+
+.social-icon.facebook {
+  background: #1877F2;
+}
+
+.social-icon:hover {
+  transform: translateY(-4px) scale(1.08);
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.2);
+}
+----------------------------------------------
     :root {
       --blue: #1457a6;
       --blue-dark: #0d3d78;
@@ -250,6 +295,30 @@
         </div>
       </article>
     </section>
+
+<div class="social-links">
+  <a href="https://www.instagram.com/kayan.international.2027/"
+     target="_blank" rel="noopener noreferrer"
+     class="social-icon instagram" aria-label="Instagram">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="5"
+            fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="12" cy="12" r="4"
+              fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="18" cy="6" r="1.2" fill="currentColor"/>
+    </svg>
+  </a>
+
+  <a href="https://www.facebook.com/profile.php?id=61597325909060"
+     target="_blank" rel="noopener noreferrer"
+     class="social-icon facebook" aria-label="Facebook">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="currentColor"
+            d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8z"/>
+    </svg>
+  </a>
+</div>
+
     <footer>© شركة كيان انترناشونال لتجارة الجملة والتجزئة</footer>
   </main>
 </body>
